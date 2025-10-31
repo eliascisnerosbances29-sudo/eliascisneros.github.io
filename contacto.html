@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Tienda de Informática</title>
+    <!-- Cargamos Tailwind CSS desde la CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Usamos la fuente Inter de Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-gray-200 antialiased">
+
+    <!-- Contenedor principal -->
+    <div class="container mx-auto max-w-7xl px-4 py-12">
+
+        <!-- Menú de Navegación -->
+        <nav class="bg-slate-800 rounded-lg shadow-md p-4 mb-12">
+            <ul class="flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-8">
+                <li>
+                    <a href="index.html" class="text-lg font-medium text-white hover:text-red-500 hover:underline transition-colors duration-200">
+                        INDEX
+                    </a>
+                </li>
+                <li>
+                    <a href="producto.html" class="text-lg font-medium text-white hover:text-red-500 hover:underline transition-colors duration-200">
+                        PRODUCTO
+                    </a>
+                </li>
+                <li>
+                    <!-- Marcamos este enlace como "activo" -->
+                    <a href="contacto.html" class="text-lg font-medium text-red-500 underline transition-colors duration-200">
+                        CONTACTO
+                    </a>
+                </li>
+                <li>
+                    <a href="ubicacion.html" class="text-lg font-medium text-white hover:text-red-500 hover:underline transition-colors duration-200">
+                        UBICACIÓN
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Título de la página -->
+        <h1 class="text-3xl md:text-4xl font-bold text-red-500 mb-10 text-center">
+            FORMULARIO DE DATOS
+        </h1>
+
+        <!-- Contenedor del Formulario -->
+        <div class="max-w-2xl mx-auto bg-slate-800 rounded-lg shadow-lg p-6 md:p-8">
+            <form action="#" method="POST">
+                <!-- Usamos un grid para alinear etiquetas e inputs -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+
+                    <!-- Nombre -->
+                    <label for="nombre" class="text-red-500 font-medium text-lg md:text-right">
+                        NOMBRE
+                    </label>
+                    <input type="text" id="nombre" name="nombre" class="md:col-span-2 bg-slate-700 text-white border border-slate-600 rounded-lg w-full p-2.5 focus:outline-none focus:ring-2 focus:ring-red-500" required>
+
+                    <!-- Direccion -->
+                    <label for="direccion" class="text-red-500 font-medium text-lg md:text-right">
+                        DIRECCION
+                    </label>
+                    <input type="text" id="direccion" name="direccion" class="md:col-span-2 bg-slate-700 text-white border border-slate-600 rounded-lg w-full p-2.5 focus:outline-none focus:ring-2 focus:ring-red-500">
+
+                    <!-- Email -->
+                    <label for="email" class="text-red-500 font-medium text-lg md:text-right">
+                        EMAIL
+                    </label>
+                    <input type="email" id="email" name="email" class="md:col-span-2 bg-slate-700 text-white border border-slate-600 rounded-lg w-full p-2.5 focus:outline-none focus:ring-2 focus:ring-red-500" required>
+
+                    <!-- Telefono -->
+                    <label for="telefono" class="text-red-500 font-medium text-lg md:text-right">
+                        TELEFONO
+                    </label>
+                    <input type="tel" id="telefono" name="telefono" class="md:col-span-2 bg-slate-700 text-white border border-slate-600 rounded-lg w-full p-2.5 focus:outline-none focus:ring-2 focus:ring-red-500">
+
+                    <!-- Distrito -->
+                    <label for="distrito" class="text-red-500 font-medium text-lg md:text-right">
+                        DISTRITO
+                    </label>
+                    <select id="distrito" name="distrito" class="md:col-span-2 bg-slate-700 text-white border border-slate-600 rounded-lg w-full p-2.5 focus:outline-none focus:ring-2 focus:ring-red-500">
+                        <option value="Carabayllo" selected>Carabayllo</option>
+                        <option value="Comas">Comas</option>
+                        <option value="Los Olivos">Los Olivos</option>
+                        <option value="Puente Piedra">Puente Piedra</option>
+                        <option value="San Martin de Porres">San Martin de Porres</option>
+                        <option value="Ancon">Ancón</option>
+                        <option value="Santa Rosa">Santa Rosa</option>
+                    </select>
+
+                    <!-- Mensaje -->
+                    <label for="mensaje" class="text-red-500 font-medium text-lg md:text-right">
+                        MENSAJE
+                    </label>
+                    <textarea id="mensaje" name="mensaje" rows="5" class="md:col-span-2 bg-slate-700 text-white border border-slate-600 rounded-lg w-full p-2.5 focus:outline-none focus:ring-2 focus:ring-red-500"></textarea>
+
+                    <!-- Botones -->
+                    <div class="md:col-span-3 flex justify-end gap-4 mt-4">
+                        <button type="reset" class="bg-gray-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-gray-700 transition-colors">
+                            Restablecer
+                        </button>
+                        <button type="submit" class="bg-red-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-red-700 transition-colors">
+                            Enviar
+                        </button>
+                    </div>
+
+                </div>
+            </form>
+        </div>
+
+        <!-- Footer -->
+        <footer class="text-center text-gray-500 mt-16 py-6 border-t border-slate-700"></footer>
+
+    </div> <!-- Fin del contenedor principal -->
+
+</body>
+</html>

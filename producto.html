@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - Tienda de Informática</title>
+    <!-- Cargamos Tailwind CSS desde la CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Usamos la fuente Inter de Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-gray-200 antialiased">
+
+    <!-- Contenedor principal -->
+    <div class="container mx-auto max-w-7xl px-4 py-12">
+
+        <!-- Menú de Navegación (Igual al de index.html) -->
+        <nav class="bg-slate-800 rounded-lg shadow-md p-4 mb-12">
+            <ul class="flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-8">
+                <li>
+                    <a href="index.html" class="text-lg font-medium text-white hover:text-red-500 hover:underline transition-colors duration-200">
+                        INDEX
+                    </a>
+                </li>
+                <li>
+                    <!-- Marcamos este enlace como "activo" -->
+                    <a href="producto.html" class="text-lg font-medium text-red-500 underline transition-colors duration-200">
+                        PRODUCTO
+                    </a>
+                </li>
+                <li>
+                    <a href="contacto.html" class="text-lg font-medium text-white hover:text-red-500 hover:underline transition-colors duration-200">
+                        CONTACTO
+                    </a>
+                </li>
+                <li>
+                    <a href="ubicacion.html" class="text-lg font-medium text-white hover:text-red-500 hover:underline transition-colors duration-200">
+                        UBICACIÓN
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Título de la página -->
+        <h1 class="text-3xl md:text-4xl font-bold text-red-500 mb-10 text-center">
+            Nuestros Productos
+        </h1>
+
+        <!-- Grid de Productos -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Producto 1 -->
+            <div class="bg-slate-800 rounded-lg shadow-lg overflow-hidden flex flex-col">
+                <img src="G14.png?text=ASUS+ROG+Zephyrus+G14" 
+                     alt="ASUS ROG Zephyrus G14" 
+                     class="w-full h-56 object-cover">
+                <!-- Contenido de la tarjeta -->
+                <div class="p-6 flex-grow flex flex-col">
+                    <h3 class="text-2xl font-bold text-white mb-2">ASUS ROG Zephyrus G14</h3>
+                    <p class="text-gray-400 mb-4 flex-grow">Laptop gamer con Ryzen 9, RTX 4060, 16GB RAM y 1TB SSD. Pantalla QHD 165Hz.</p>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-2xl font-bold text-red-400">S/ 6,499.00</span>
+                        <a href="#" class="bg-red-600 text-white px-4 py-2 rounded-lg font-semibold hover:bg-red-700 transition-colors">
+                            Ver más
+                        </a>
+                    </div>
+              </div>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="bg-slate-800 rounded-lg shadow-lg overflow-hidden flex flex-col">
+                <img src="G5.jpeg?text=Samsung+Odyssey+G5" 
+                     alt="Monitor Samsung Odyssey G5" 
+                     class="w-full h-56 object-cover">
+                <!-- Contenido de la tarjeta -->
+                <div class="p-6 flex-grow flex flex-col">
+                    <h3 class="text-2xl font-bold text-white mb-2">Monitor Samsung Odyssey G5</h3>
+                    <p class="text-gray-400 mb-4 flex-grow">Monitor curvo WQHD (2560x1440) de 27 pulgadas. 144Hz de tasa de refresco y 1ms de respuesta.</p>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-2xl font-bold text-red-400">S/ 1,350.00</span>
+                        <a href="#" class="bg-red-600 text-white px-4 py-2 rounded-lg font-semibold hover:bg-red-700 transition-colors">
+                            Ver más
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="bg-slate-800 rounded-lg shadow-lg overflow-hidden flex flex-col">
+                <img src="images.jpeg?text=HyperX+Alloy+Origins" 
+                     alt="Teclado Mecánico HyperX Alloy Origins" 
+                     class="w-full h-56 object-cover">
+                <!-- Contenido de la tarjeta -->
+                <div class="p-6 flex-grow flex flex-col">
+                    <h3 class="text-2xl font-bold text-white mb-2">Teclado HyperX Alloy Origins</h3>
+                    <p class="text-gray-400 mb-4 flex-grow">Teclado mecánico TKL con switches HyperX Red (lineales). Cuerpo de aluminio y RGB personalizable.</p>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-2xl font-bold text-red-400">S/ 399.00</span>
+                        <a href="#" class="bg-red-600 text-white px-4 py-2 rounded-lg font-semibold hover:bg-red-700 transition-colors">
+                            Ver más
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 4 -->
+            <div class="bg-slate-800 rounded-lg shadow-lg overflow-hidden flex flex-col">
+                <img src="AMD-Ryzen-5-3600.png?text=AMD+Ryzen+5+5600X" 
+                     alt="Procesador AMD Ryzen 5 5600X" 
+                     class="w-full h-56 object-cover">
+                <!-- Contenido de la tarjeta -->
+                <div class="p-6 flex-grow flex flex-col">
+                    <h3 class="text-2xl font-bold text-white mb-2">Procesador AMD Ryzen 5 5600X</h3>
+                    <p class="text-gray-400 mb-4 flex-grow">Procesador de 6 núcleos y 12 hilos. Ideal para gaming y productividad. Incluye disipador Wraith Stealth.</p>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-2xl font-bold text-red-400">S/ 580.00</span>
+                        <a href="#" class="bg-red-600 text-white px-4 py-2 rounded-lg font-semibold hover:bg-red-700 transition-colors">
+                            Ver más
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 5 -->
+            <div class="bg-slate-800 rounded-lg shadow-lg overflow-hidden flex flex-col">
+                <img src="LOGI.jpeg?text=Logitech+G+Pro+X+Superlight" 
+                     alt="Mouse Logitech G Pro X Superlight" 
+                     class="w-full h-56 object-cover">
+                <!-- Contenido de la tarjeta -->
+                <div class="p-6 flex-grow flex flex-col">
+                    <h3 class="text-2xl font-bold text-white mb-2">Mouse Logitech G Pro X Superlight</h3>
+                    <p class="text-gray-400 mb-4 flex-grow">Mouse gamer inalámbrico ultraligero (menos de 63g). Sensor HERO 25K de alta precisión.</p>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-2xl font-bold text-red-400">S/ 499.00</span>
+                        <a href="#" class="bg-red-600 text-white px-4 py-2 rounded-lg font-semibold hover:bg-red-700 transition-colors">
+                            Ver más
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 6 -->
+            <div class="bg-slate-800 rounded-lg shadow-lg overflow-hidden flex flex-col">
+                <img src="4070.jpeg?text=NVIDIA+RTX+4070" 
+                     alt="Tarjeta Gráfica NVIDIA RTX 4070" 
+                     class="w-full h-56 object-cover">
+                <!-- Contenido de la tarjeta -->
+                <div class="p-6 flex-grow flex flex-col">
+                    <h3 class="text-2xl font-bold text-white mb-2">GPU NVIDIA RTX 4070</h3>
+                    <p class="text-gray-400 mb-4 flex-grow">Tarjeta gráfica con 12GB GDDR6X. Excelente rendimiento en 1440p con DLSS 3 y Ray Tracing.</p>
+
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-2xl font-bold text-red-400">S/ 2,750.00</span>
+                        <a href="#" class="bg-red-600 text-white px-4 py-2 rounded-lg font-semibold hover:bg-red-700 transition-colors">
+                            Ver más
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div> <!-- Fin del grid de productos -->
+
+        <!-- Footer -->
+        <footer class="text-center text-gray-500 mt-16 py-6 border-t border-slate-700"></footer>
+
+    </div> <!-- Fin del contenedor principal -->
+
+</body>
+</html>
+

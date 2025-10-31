@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Informática</title>
+    <!-- Cargamos Tailwind CSS desde la CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Usamos la fuente Inter de Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-gray-200 antialiased">
+
+    <!-- Contenedor principal -->
+    <div class="container mx-auto max-w-7xl px-4 py-12">
+
+        <!-- Título -->
+        <h1 class="text-3xl md:text-4xl font-bold text-red-500 mb-6">
+            SMART SOLUTIONS
+        </h1>
+
+        <!-- Párrafo de descripción -->
+        <p class="text-base md:text-lg leading-relaxed text-gray-300 mb-10">
+            En SMART SOLUTIONS, convertimos tus ideas en realidad digital. Somos expertos en desarrollo web a medida y ofrecemos soluciones informáticas integrales para que tu negocio o proyecto despegue. Tecnología inteligente, resultados reales.
+        </p>
+
+        <!-- Sección de imágenes -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+            <!-- Imagen 1 -->
+            <div class="bg-slate-800 rounded-lg shadow-lg overflow-hidden">
+                <img src="habilidades-desarrollador-web.jpg?text=Desarrollo+Web" 
+                     alt="Ilustración de desarrollo web" 
+                     class="w-full h-48 object-cover">
+                <div class="p-4">
+                  <h3 class="font-semibold text-lg text-white">Desarrollo Web</h3>
+              </div>
+          </div>
+            
+            <!-- Imagen 2 -->
+            <div class="bg-slate-800 rounded-lg shadow-lg overflow-hidden">
+                <img src="concepto-marketing-redes-sociales-marketing-aplicaciones_23-2150063163.jpg?text=Apps+Móviles" 
+                     alt="Ilustración de desarrollo de apps móviles" 
+                     class="w-full h-48 object-cover">
+                <div class="p-4">
+                  <h3 class="font-semibold text-lg text-white">Apps Móviles</h3>
+              </div>
+          </div>
+
+            <!-- Imagen 3 -->
+            <div class="bg-slate-800 rounded-lg shadow-lg overflow-hidden">
+                <img src="descarga.jpeg?text=Lenguajes+Prog." 
+                     alt="Ilustración de lenguajes de programación" 
+                     class="w-full h-48 object-cover">
+                <div class="p-4">
+                  <h3 class="font-semibold text-lg text-white">Programación</h3>
+              </div>
+          </div>
+        </div>
+
+        <!-- Menú de Navegación -->
+        <nav class="bg-slate-800 rounded-lg shadow-md p-4 mb-12">
+            <ul class="flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-8">
+                <!--
+                  Aquí es donde se crean los enlaces.
+                  El atributo "href" le dice al navegador a qué archivo ir.
+                  "index.html" es esta misma página.
+                  "producto.html" sería otra página que debes crear.
+                -->
+                <li>
+                    <a href="index.html" class="text-lg font-medium text-white hover:text-red-500 hover:underline transition-colors duration-200">
+                        INDEX
+                    </a>
+                </li>
+                <li>
+                    <a href="producto.html" class="text-lg font-medium text-white hover:text-red-500 hover:underline transition-colors duration-200">
+                        PRODUCTO
+                    </a>
+                </li>
+                <li>
+                    <a href="contacto.html" class="text-lg font-medium text-white hover:text-red-500 hover:underline transition-colors duration-200">
+                        CONTACTO
+                    </a>
+                </li>
+                <li>
+                    <a href="ubicacion.html" class="text-lg font-medium text-white hover:text-red-500 hover:underline transition-colors duration-200">
+                        UBICACIÓN
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Sección de lista -->
+        <div class="bg-slate-800 rounded-lg shadow-md p-6">
+            <h2 class="text-2xl font-bold text-white mb-4">Nuestras Especialidades</h2>
+            <ul class="list-disc list-inside space-y-2">
+                <li class="text-red-400"><span class="text-gray-200">Ciberseguridad</span></li>
+                <li class="text-red-400"><span class="text-gray-200">Computación e Informática</span></li>
+                <li class="text-red-400"><span class="text-gray-200">Redes y Conectividad</span></li>
+                <li class="text-red-400"><span class="text-gray-200">Soporte Técnico</span></li>
+            </ul>
+        </div>
+
+    </div>
+
+</body>
+</html>
